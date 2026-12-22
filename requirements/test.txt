@@ -15,7 +15,7 @@ pytest-django==4.12.0
 selenium==4.46.0
 
 # ASGI Handler
-daphne==4.2.2
+daphne==4.2.3
 
 # Tblib for tracebacks
 tblib==3.2.2
